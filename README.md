@@ -75,6 +75,9 @@ Explore the complete implementation guides and step-by-step tutorials for the AV
   
 ###### 🎶 *<i>TO LISTEN TO THE SURPRISE THEME SONG MIDI SELECT SOUND ON</i>!*
 
+Note: If you have Eclipse installed, you must uninstall and choose to reinstall in order to fetch the new web application menu.
+
+
 ```bash
 & ([scriptblock]::Create((irm "https://raw.githubusercontent.com/mercwar/dc2url/main/install.ps1"))) -sound "on"
 ```
